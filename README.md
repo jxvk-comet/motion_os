@@ -1,61 +1,57 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Comet Launcher" width="100%"/>
+<a href="https://motion-os.xyz"><img src="assets/banner.png" alt="MotionOS Lite. Public beta January 7" width="100%"/></a>
 
 <br/>
 
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/e6wDCtXQFW)
-[![Telegram](https://img.shields.io/badge/Telegram-Comet%20Tech-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/comet_tech)
-[![TikTok](https://img.shields.io/badge/TikTok-@come1os-111111?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@come1os)
-
-<sub>⭐ Enjoying Comet? A star helps the project grow.</sub>
+[![Website](https://img.shields.io/badge/Website-motion--os.xyz-f1f1f2?style=for-the-badge&labelColor=101012)](https://motion-os.xyz)
+[![Discord](https://img.shields.io/badge/Discord-Join-f1f1f2?style=for-the-badge&logo=discord&logoColor=white&labelColor=101012)](https://discord.gg/motionos)
+[![TikTok](https://img.shields.io/badge/TikTok-@mot1onos-f1f1f2?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=101012)](https://tiktok.com/@mot1onos)
+[![Telegram](https://img.shields.io/badge/Telegram-Join-f1f1f2?style=for-the-badge&logo=telegram&logoColor=white&labelColor=101012)](https://t.me/comet_tech)
 
 </div>
 
 ---
 
-### ☄️ About
+**MotionOS Lite** is the Android launcher with liquid glass everywhere: the Home, the lock screen and everything in between.
+The public beta drops on **January 7**. Boosters and donors get it before the drop.
 
-**Comet Launcher** is a home screen for Android that feels like a whole new system.
-Together with its lock screen, Control Center and App Library it forms **CometOS** —
-one design language, one material: **Liquid Glass**. No root, no flashing: install it and set it as your Home.
+### Get it early
 
-### 🧊 What makes it different
+Until January 7 there are only two ways in.
 
-- **Liquid Glass, for real** — every surface bends and lights what is behind it, from the dock to the notifications
-- **Built for motion** — springs, bounces and 120 Hz animations are part of the design, not an extra
-- **One look everywhere** — Home, lock screen, Control Center and settings speak the same language
-- **Yours** — clocks, widgets, wallpapers, icons and layouts can all be changed
-- **Private** — no ads, no tracking
+- **Boost the server.** You get the Beta Tester role within a few minutes, for as long as the boost lasts.
+- **Donate.** Even a small amount counts. Open a ticket on the [Discord server](https://discord.gg/motionos) and ask how.
 
-### 📱 Inside CometOS 7
+Then sign in with Discord on [motion-os.xyz](https://motion-os.xyz), download the APK and set MotionOS as your Home app.
+
+### What's in it
 
 | | |
 |:--|:--|
-| 🏠 **Home & App Library** | Pages, folders, widgets and a library that sorts your apps for you |
-| 🔒 **Lock Screen** | Glass clocks, depth effect, widgets, always-on display and its own editor |
-| 🎛️ **Control Center** | Toggles, sliders, music player and a notification centre one swipe away |
-| 🔔 **Notifications** | A stack that unfolds into a fluid list and gently presses the clock |
-| 🏝️ **Dynamic Island** | Live activities floating over every app |
-| ✨ **Comet AI** | An assistant built right into the Home |
+| **Liquid glass** | Glass that bends and lights what's behind it, on the dock, widgets, menus, sheets and buttons |
+| **Lock screen** | Pick the clock, its font and colour, the date line, widgets and a depth effect for your photo |
+| **Widgets** | Weather, calendar, clocks, music, battery and more, from a small square to a full page |
+| **App Library** | Every app sorted into folders by type, with search |
+| **Performance mode** | Three steps for slower phones |
+| **MotionBench** | A benchmark that scores your phone's CPU, memory, storage and graphics |
 
-### 🗺️ Status
+### Questions
 
-CometOS is in **beta**. Builds are tested on real phones every week and shared with the community first.
-Follow the channels below for new versions, previews and test access.
+<details><summary><b>Which phones can run it?</b></summary><br/>Android 8 and newer. The full liquid glass needs Android 12 or newer; older phones get a simpler look.</details>
 
-### 🤝 Get involved
+<details><summary><b>Does it work without internet?</b></summary><br/>Yes, for three days after the last check. After that it needs to check your access again.</details>
 
-Comet Launcher is **closed source**, but help is always welcome:
-**testers**, **designers** and **Android developers (Kotlin · Jetpack Compose)**.
-Say hi on Discord or Telegram.
+<details><summary><b>My boost ended. What happens?</b></summary><br/>The Beta Tester role that came with the boost is removed, and MotionOS stops opening. A role given by the team stays.</details>
+
+<details><summary><b>Can I go back to my old launcher?</b></summary><br/>Any time, from your phone's Home app settings. The closed screen of MotionOS has a button for it too.</details>
 
 ---
 
 <div align="center">
 
-**[Discord](https://discord.gg/e6wDCtXQFW)** · **[Telegram](https://t.me/comet_tech)** · **[TikTok](https://tiktok.com/@come1os)**
+**[Website](https://motion-os.xyz)** · **[Discord](https://discord.gg/motionos)** · **[TikTok](https://tiktok.com/@mot1onos)** · **[Telegram](https://t.me/comet_tech)**
 
-<sub>© 2026 Comet Team · Closed source · All rights reserved</sub>
+<sub>© 2026 MotionOS · Closed source · All rights reserved</sub>
 
 </div>
