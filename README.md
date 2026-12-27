@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://motion-os.xyz"><img src="assets/banner.png" alt="MotionOS Lite. Public beta January 7" width="100%"/></a>
+<a href="https://motion-os.xyz"><img src="assets/motionos-banner.png" alt="MotionOS Lite. Public beta January 7" width="100%"/></a>
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-motion--os.xyz-f1f1f2?style=for-the-badge&labelColor=101012)](https://motion-os.xyz)
-[![Discord](https://img.shields.io/badge/Discord-Join-f1f1f2?style=for-the-badge&logo=discord&logoColor=white&labelColor=101012)](https://discord.gg/motionos)
-[![TikTok](https://img.shields.io/badge/TikTok-@mot1onos-f1f1f2?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=101012)](https://tiktok.com/@mot1onos)
-[![Telegram](https://img.shields.io/badge/Telegram-Join-f1f1f2?style=for-the-badge&logo=telegram&logoColor=white&labelColor=101012)](https://t.me/comet_tech)
+<a href="https://motion-os.xyz"><img src="assets/link-website.svg" alt="Website" height="40"/></a>
+<a href="https://discord.gg/motionos"><img src="assets/link-discord.svg" alt="Discord" height="40"/></a>
+<a href="https://tiktok.com/@mot1onos"><img src="assets/link-tiktok.svg" alt="TikTok" height="40"/></a>
+<a href="https://t.me/comet_tech"><img src="assets/link-telegram.svg" alt="Telegram" height="40"/></a>
 
 </div>
 
